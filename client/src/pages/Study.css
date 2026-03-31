@@ -1,0 +1,145 @@
+.study-wrap {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.flashcard {
+  perspective: 1000px;
+  min-height: 280px;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  outline: none;
+}
+
+.flashcard:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: var(--radius);
+}
+
+.flashcard-inner {
+  position: relative;
+  width: 100%;
+  min-height: 280px;
+  transition: transform 0.55s ease;
+  transform-style: preserve-3d;
+}
+
+.flashcard.flipped .flashcard-inner {
+  transform: rotateY(180deg);
+}
+
+.flashcard-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.flashcard-face.back {
+  transform: rotateY(180deg);
+}
+
+.badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  background: rgba(61, 214, 198, 0.15);
+  color: var(--accent);
+}
+
+.term {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.pron {
+  font-family: "JetBrains Mono", monospace;
+  color: var(--muted);
+  margin: 0.5rem 0 0;
+}
+
+.hint {
+  margin: 1.5rem 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.meaning {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.45;
+}
+
+.example {
+  margin: 1rem 0 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+  border-left: 3px solid var(--accent);
+  padding-left: 1rem;
+  text-align: left;
+  width: 100%;
+}
+
+.rating-bar {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+@media (min-width: 480px) {
+  .rating-bar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.rating-bar .rate {
+  padding: 0.85rem 0.5rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  color: var(--bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.rating-bar kbd {
+  font-size: 0.7rem;
+  opacity: 0.85;
+  font-family: inherit;
+}
+
+.rate.again {
+  background: #c94c4c;
+}
+
+.rate.hard {
+  background: var(--warning);
+  color: var(--bg);
+}
+
+.rate.good {
+  background: var(--accent-dim);
+}
+
+.rate.easy {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.rating-bar .rate:hover {
+  filter: brightness(1.08);
+}

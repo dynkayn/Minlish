@@ -1,0 +1,32 @@
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - minlish_mongo:/data/db
+
+  api:
+    build: ./server
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      PORT: 5000
+      MONGODB_URI: mongodb://mongo:27017/minlish
+      JWT_SECRET: ${JWT_SECRET:-dev-change-in-production-minlish-secret}
+      CLIENT_ORIGIN: http://localhost:5173
+    depends_on:
+      - mongo
+
+  web:
+    build: ./client
+    restart: unless-stopped
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+
+volumes:
+  minlish_mongo:

@@ -1,0 +1,194 @@
+{
+  "user": {
+    "email": "demo@minlish.local",
+    "password": "MinlishDemo123",
+    "name": "Người học Demo",
+    "goal": "IELTS",
+    "level": "B1"
+  },
+  "sets": [
+    {
+      "title": "IELTS — Academic vocabulary",
+      "description": "Từ thường gặp trong bài đọc/viết IELTS",
+      "tags": ["IELTS", "Academic"],
+      "words": [
+        {
+          "term": "contribute",
+          "pronunciation": "/kənˈtrɪbjuːt/",
+          "meaning": "to give something, especially money or time, to help achieve something",
+          "example": "Everyone should contribute to protecting the environment.",
+          "collocations": "contribute to sth; contribute financially",
+          "relatedWords": "contribution, contributor",
+          "notes": ""
+        },
+        {
+          "term": "significant",
+          "pronunciation": "/sɪɡˈnɪfɪkənt/",
+          "meaning": "important or noticeable",
+          "example": "The study found a significant increase in pollution levels.",
+          "collocations": "significant change, statistically significant",
+          "relatedWords": "significance, significantly",
+          "notes": ""
+        },
+        {
+          "term": "estimate",
+          "pronunciation": "/ˈestɪmət/",
+          "meaning": "a guess about how much something may cost or how big something is",
+          "example": "According to one estimate, the project will take two years.",
+          "collocations": "rough estimate, conservative estimate",
+          "relatedWords": "estimated, estimation",
+          "notes": ""
+        },
+        {
+          "term": "evidence",
+          "pronunciation": "/ˈevɪdəns/",
+          "meaning": "facts or information that show something is true",
+          "example": "There is no evidence to support this theory.",
+          "collocations": "scientific evidence, strong evidence",
+          "relatedWords": "evident, evidently",
+          "notes": ""
+        },
+        {
+          "term": "impact",
+          "pronunciation": "/ˈɪmpækt/",
+          "meaning": "a powerful effect on a situation or person",
+          "example": "Tourism can have a negative impact on local culture.",
+          "collocations": "environmental impact, have an impact on",
+          "relatedWords": "impacted, impactful",
+          "notes": ""
+        },
+        {
+          "term": "perspective",
+          "pronunciation": "/pəˈspektɪv/",
+          "meaning": "a particular way of thinking about something",
+          "example": "The documentary offers a new perspective on the war.",
+          "collocations": "from a global perspective",
+          "relatedWords": "prospect, viewpoint",
+          "notes": ""
+        },
+        {
+          "term": "resource",
+          "pronunciation": "/rɪˈsɔːs/",
+          "meaning": "something useful that an organization or country has",
+          "example": "The country is rich in natural resources.",
+          "collocations": "natural resources, human resources",
+          "relatedWords": "resourceful, under-resourced",
+          "notes": ""
+        },
+        {
+          "term": "strategy",
+          "pronunciation": "/ˈstrætədʒi/",
+          "meaning": "a detailed plan for achieving success",
+          "example": "The company adopted a new marketing strategy.",
+          "collocations": "long-term strategy, business strategy",
+          "relatedWords": "strategic, strategist",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "title": "Business & Workplace",
+      "description": "Từ vựng công sở, họp hành",
+      "tags": ["Business", "TOEIC"],
+      "words": [
+        {
+          "term": "deadline",
+          "pronunciation": "/ˈdedlaɪn/",
+          "meaning": "a time by which something must be finished",
+          "example": "We must meet the deadline for the quarterly report.",
+          "collocations": "miss a deadline, tight deadline",
+          "relatedWords": "due date, timeline",
+          "notes": ""
+        },
+        {
+          "term": "negotiate",
+          "pronunciation": "/nɪˈɡəʊʃieɪt/",
+          "meaning": "to try to reach an agreement by discussion",
+          "example": "The unions will negotiate with management next week.",
+          "collocations": "negotiate a deal, negotiate terms",
+          "relatedWords": "negotiation, negotiator",
+          "notes": ""
+        },
+        {
+          "term": "revenue",
+          "pronunciation": "/ˈrevənjuː/",
+          "meaning": "income from business activities or taxes",
+          "example": "Annual revenue grew by 10 percent last year.",
+          "collocations": "generate revenue, annual revenue",
+          "relatedWords": "revenues, turnover",
+          "notes": ""
+        },
+        {
+          "term": "stakeholder",
+          "pronunciation": "/ˈsteɪkhəʊldə/",
+          "meaning": "a person or group affected by an organization’s decisions",
+          "example": "We consulted all major stakeholders before the merger.",
+          "collocations": "key stakeholders, external stakeholders",
+          "relatedWords": "shareholder, interest group",
+          "notes": ""
+        },
+        {
+          "term": "feedback",
+          "pronunciation": "/ˈfiːdbæk/",
+          "meaning": "comments about how well someone is doing",
+          "example": "The manager gave constructive feedback after the presentation.",
+          "collocations": "positive feedback, customer feedback",
+          "relatedWords": "feed back (verb, less common)",
+          "notes": ""
+        },
+        {
+          "term": "implement",
+          "pronunciation": "/ˈɪmplɪment/",
+          "meaning": "to put a plan into action",
+          "example": "It took six months to implement the new policy.",
+          "collocations": "implement a plan, implement changes",
+          "relatedWords": "implementation, implementer",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "title": "Travel & Daily life",
+      "description": "Du lịch, sinh hoạt — ôn nhanh",
+      "tags": ["Travel", "A2-B1"],
+      "words": [
+        {
+          "term": "reservation",
+          "pronunciation": "/ˌrezəˈveɪʃn/",
+          "meaning": "an arrangement to keep a seat, room, or table for someone",
+          "example": "I made a reservation at the hotel under my name.",
+          "collocations": "hotel reservation, cancel a reservation",
+          "relatedWords": "reserve, booking",
+          "notes": ""
+        },
+        {
+          "term": "itinerary",
+          "pronunciation": "/aɪˈtɪnərəri/",
+          "meaning": "a planned route or journey",
+          "example": "Our itinerary includes three cities in five days.",
+          "collocations": "travel itinerary, detailed itinerary",
+          "relatedWords": "route, schedule",
+          "notes": ""
+        },
+        {
+          "term": "luggage",
+          "pronunciation": "/ˈlʌɡɪdʒ/",
+          "meaning": "bags and suitcases you take when travelling",
+          "example": "Please do not leave your luggage unattended.",
+          "collocations": "hand luggage, excess luggage",
+          "relatedWords": "baggage, suitcase",
+          "notes": ""
+        },
+        {
+          "term": "delay",
+          "pronunciation": "/dɪˈleɪ/",
+          "meaning": "a period of time when something is late",
+          "example": "The flight was delayed due to bad weather.",
+          "collocations": "flight delay, without delay",
+          "relatedWords": "delayed, postponement",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}
